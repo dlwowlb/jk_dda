@@ -1,3 +1,7 @@
+https://jk-dda-haf4.vercel.app/goal?goal=Deadline&start_date=2026-02-22&goal_date=2026-03-05&bg=%23ffffff&fill=%2310b981&text=%23000000
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
